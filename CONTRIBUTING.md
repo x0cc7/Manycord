@@ -6,7 +6,7 @@
 
     ```bash
     cd path/to/Vencord/src/userplugins
-    git clone https://github.com/zpt0/manycord.git
+    git clone https://github.com/x0cc7/manycord.git
     ```
 
 2. Generate a local TypeScript config (gitignored, because it overrides Vencord's module resolution and breaks `pnpm build`):

@@ -23,7 +23,7 @@ This is a custom userplugin and is not included in the official Vencord build. Y
 
     ```bash
     cd path/to/Vencord/src/userplugins
-    git clone https://github.com/zpt0/manycord.git
+    git clone https://github.com/x0cc7/manycord.git
     ```
 
 2. Rebuild Vencord with `pnpm build` (or your equivalent build command).

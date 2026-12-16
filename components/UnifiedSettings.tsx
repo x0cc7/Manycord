@@ -36,7 +36,7 @@ const UPDATE_TARGETS: readonly UpdateTarget[] = [
         version: PLUGIN_VERSION,
         checkUrl: UPDATE_CHECK_URL,
         releasesUrl: GITHUB_RELEASE_URL,
-        changelogUrl: "https://github.com/zpt0/Manycord/blob/main/CHANGELOG.md",
+        changelogUrl: "https://github.com/x0cc7/Manycord/blob/main/CHANGELOG.md",
     },
 ];
 
@@ -63,8 +63,8 @@ export const config: UnifiedSettingsConfig = {
     pluginName: "Manycord",
     version: PLUGIN_VERSION,
     tagline: "Use more than five accounts in Discord's built-in account switcher.",
-    license: "MIT · zpt0.dev",
-    sourceUrl: "https://github.com/zpt0/Manycord",
+    license: "MIT · x0cc7",
+    sourceUrl: "https://github.com/x0cc7/Manycord",
     updates: UPDATE_TARGETS,
     settings,
     definition: definition.definition,

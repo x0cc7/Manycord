@@ -28,5 +28,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - CI workflow with typecheck, lint and formatting checks.
 - Type stubs and `tsconfig.template.json` for standalone type-checking.
 
-[0.1.1]: https://github.com/zpt0/manycord/releases/tag/v0.1.1
-[0.1.0]: https://github.com/zpt0/manycord/releases/tag/v0.1.0
+[0.1.1]: https://github.com/x0cc7/manycord/releases/tag/v0.1.1
+[0.1.0]: https://github.com/x0cc7/manycord/releases/tag/v0.1.0

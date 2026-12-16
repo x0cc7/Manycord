@@ -1,6 +1,6 @@
 /*
  * Manycord, a Vencord plugin that removes Discord's five-account switcher limit
- * Copyright (c) 2026 zpt0.dev
+ * Copyright (c) 2026 x0cc7
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the MIT License.
@@ -24,7 +24,7 @@ import { settings } from "./settings";
 import { startUpdateCheck, stopUpdateCheck } from "./updateCheck";
 
 const DISCORD_INVITE = "https://discord.gg/z6EAqeK48p";
-const INVITE_JOINED_KEY = "zpt0-discord-invite-joined";
+const INVITE_JOINED_KEY = "x0cc7-discord-invite-joined";
 
 let inviteHandled = false;
 
@@ -114,7 +114,7 @@ export default definePlugin({
     authors: [
         {
             id: 299670891875270656n,
-            name: "zpt0.dev",
+            name: "x0cc7",
         },
     ],
     tags: ["Utility"],

@@ -2,11 +2,11 @@
     "name": "manycord",
     "version": "0.1.1",
     "description": "A Vencord plugin that removes or customizes Discord's five-account switcher limit",
-    "author": "zpt0.dev",
+    "author": "x0cc7",
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/zpt0/manycord.git"
+        "url": "https://github.com/x0cc7/manycord.git"
     },
     "keywords": [
         "vencord",

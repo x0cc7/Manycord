@@ -19,7 +19,7 @@ describe("Manycord feature preservation", () => {
             'name: "Manycord"',
             '"Remove or customize the five-account limit in Discord\'s built-in account switcher."',
             "id: 299670891875270656n",
-            'name: "zpt0.dev"',
+            'name: "x0cc7"',
             'tags: ["Utility"]',
         ]) {
             expect(index, text).toContain(text);
@@ -37,10 +37,10 @@ describe("Manycord feature preservation", () => {
     it("preserves update-check and invite constants", () => {
         const constants = source("constants.ts");
         const index = source("index.ts");
-        expect(constants).toContain('export const GITHUB_REPO = "zpt0/Manycord";');
+        expect(constants).toContain('export const GITHUB_REPO = "x0cc7/Manycord";');
         expect(constants).toContain("/releases/latest");
         expect(index).toContain('const DISCORD_INVITE = "https://discord.gg/z6EAqeK48p";');
-        expect(index).toContain('const INVITE_JOINED_KEY = "zpt0-discord-invite-joined";');
+        expect(index).toContain('const INVITE_JOINED_KEY = "x0cc7-discord-invite-joined";');
         expect(index).toContain('window.open(DISCORD_INVITE, "_blank")');
     });
 

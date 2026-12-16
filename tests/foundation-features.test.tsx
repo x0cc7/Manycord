@@ -55,7 +55,7 @@ describe("Manycord shared foundation features", () => {
             String(element.props.href)
         );
 
-        expect(links).toContain("https://github.com/zpt0/Manycord/releases/latest");
-        expect(links).toContain("https://github.com/zpt0/Manycord/blob/main/CHANGELOG.md");
+        expect(links).toContain("https://github.com/x0cc7/Manycord/releases/latest");
+        expect(links).toContain("https://github.com/x0cc7/Manycord/blob/main/CHANGELOG.md");
     });
 });

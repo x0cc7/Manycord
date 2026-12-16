@@ -5,7 +5,7 @@ import { settings } from "../settings";
 import { __guildStoreState, UserStore } from "./helpers/vencord-mocks";
 
 const DISCORD_INVITE = "https://discord.gg/z6EAqeK48p";
-const INVITE_JOINED_KEY = "zpt0-discord-invite-joined";
+const INVITE_JOINED_KEY = "x0cc7-discord-invite-joined";
 const SUPPORT_GUILD_ID = "1508481905291558942";
 
 describe("Manycord plugin behavior", () => {
@@ -41,7 +41,7 @@ describe("Manycord plugin behavior", () => {
         expect(plugin.description).toBe(
             "Remove or customize the five-account limit in Discord's built-in account switcher."
         );
-        expect(plugin.authors).toEqual([{ id: 299670891875270656n, name: "zpt0.dev" }]);
+        expect(plugin.authors).toEqual([{ id: 299670891875270656n, name: "x0cc7" }]);
         expect(plugin.tags).toEqual(["Utility"]);
         expect(plugin.settings).toBe(settings);
     });

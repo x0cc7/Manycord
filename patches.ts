@@ -1,6 +1,6 @@
 /*
  * Manycord, a Vencord plugin that removes Discord's five-account switcher limit
- * Copyright (c) 2026 zpt0.dev
+ * Copyright (c) 2026 x0cc7
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the MIT License.
